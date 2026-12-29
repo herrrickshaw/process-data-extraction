@@ -1,0 +1,2250 @@
+{
+ "schema_version": "1.0",
+ "page": 1,
+ "sheet": {
+  "title": "Butane regeneration air cooler and water cooler",
+  "drawing_type": "pid",
+  "legend_notes": [
+   "Title block and drawing number removed from the published copy",
+   "Instrument numbers are prefixed with the unit number (note 6)",
+   "Note 8 sequence-valve detail (KX, ZL) is a typical detail, not extracted"
+  ]
+ },
+ "equipment": [
+  {
+   "id": "E-234-009",
+   "tag": "E-234-009",
+   "kind": "cooler",
+   "bbox": [
+    0.243,
+    0.327,
+    0.329,
+    0.408
+   ],
+   "confidence": 0.95,
+   "name": "BUTANE REGENERATION AIR COOLER",
+   "attributes": {
+    "duty": "17.9 MMBTU/hr",
+    "surface": "50851 ft2",
+    "design": "570/FV psig / 610/27.1 F"
+   }
+  },
+  {
+   "id": "E-234-010A",
+   "tag": "E-234-010A",
+   "kind": "heat_exchanger",
+   "bbox": [
+    0.493,
+    0.554,
+    0.588,
+    0.583
+   ],
+   "confidence": 0.95,
+   "name": "BUTANE REGENERATION WATER COOLER",
+   "attributes": {
+    "duty": "12.46 MMBTU/hr (A/B total)",
+    "surface": "2 x 3335 ft2",
+    "design_shell": "570/FV psig / 560/27.1 F",
+    "design_tube": "440/FV psig / 180 F"
+   },
+   "notes": "Printed once as E-234-010A/B; upper shell"
+  },
+  {
+   "id": "E-234-010B",
+   "tag": "E-234-010B",
+   "kind": "heat_exchanger",
+   "bbox": [
+    0.493,
+    0.632,
+    0.588,
+    0.661
+   ],
+   "confidence": 0.95,
+   "name": "BUTANE REGENERATION WATER COOLER",
+   "attributes": {
+    "duty": "12.46 MMBTU/hr (A/B total)",
+    "surface": "2 x 3335 ft2",
+    "design_shell": "570/FV psig / 560/27.1 F",
+    "design_tube": "440/FV psig / 180 F"
+   },
+   "notes": "Printed once as E-234-010A/B; lower shell"
+  },
+  {
+   "id": "FAN-A",
+   "tag": null,
+   "kind": "fan",
+   "bbox": [
+    0.2693,
+    0.4347,
+    0.288,
+    0.4498
+   ],
+   "confidence": 0.95,
+   "name": "Air cooler fan A",
+   "part_of": "E-234-009"
+  },
+  {
+   "id": "MOTOR-A",
+   "tag": null,
+   "kind": "motor",
+   "bbox": [
+    0.2733,
+    0.4554,
+    0.284,
+    0.4781
+   ],
+   "confidence": 0.95,
+   "name": "Fan motor A",
+   "part_of": "E-234-009"
+  },
+  {
+   "id": "MCC-A",
+   "tag": null,
+   "kind": "other",
+   "bbox": [
+    0.2393,
+    0.5441,
+    0.254,
+    0.5648
+   ],
+   "confidence": 0.95,
+   "name": "MCC (motor control centre) A",
+   "part_of": "E-234-009"
+  },
+  {
+   "id": "FAN-B",
+   "tag": null,
+   "kind": "fan",
+   "bbox": [
+    0.298,
+    0.4347,
+    0.3167,
+    0.4498
+   ],
+   "confidence": 0.95,
+   "name": "Air cooler fan B",
+   "part_of": "E-234-009"
+  },
+  {
+   "id": "MOTOR-B",
+   "tag": null,
+   "kind": "motor",
+   "bbox": [
+    0.302,
+    0.4554,
+    0.3127,
+    0.4781
+   ],
+   "confidence": 0.95,
+   "name": "Fan motor B",
+   "part_of": "E-234-009"
+  },
+  {
+   "id": "MCC-B",
+   "tag": null,
+   "kind": "other",
+   "bbox": [
+    0.3173,
+    0.5441,
+    0.332,
+    0.5648
+   ],
+   "confidence": 0.95,
+   "name": "MCC (motor control centre) B",
+   "part_of": "E-234-009"
+  }
+ ],
+ "components": [
+  {
+   "id": "V1",
+   "kind": "manual_valve",
+   "tag": null,
+   "bbox": [
+    0.1227,
+    0.3527,
+    0.1333,
+    0.364
+   ],
+   "confidence": 0.93,
+   "normal_position": "open",
+   "notes": "CSO (car-sealed open)"
+  },
+  {
+   "id": "KV-2904",
+   "kind": "on_off_valve",
+   "tag": "KV-2904",
+   "bbox": [
+    0.14,
+    0.3527,
+    0.1507,
+    0.364
+   ],
+   "confidence": 0.93,
+   "fail_position": "FL",
+   "notes": "Sequence valve, note 8"
+  },
+  {
+   "id": "V2",
+   "kind": "manual_valve",
+   "tag": null,
+   "bbox": [
+    0.154,
+    0.3527,
+    0.1647,
+    0.364
+   ],
+   "confidence": 0.93,
+   "normal_position": "open",
+   "notes": "CSO (car-sealed open)"
+  },
+  {
+   "id": "V3",
+   "kind": "manual_valve",
+   "tag": null,
+   "bbox": [
+    0.2107,
+    0.3357,
+    0.2213,
+    0.347
+   ],
+   "confidence": 0.93,
+   "size": "8\""
+  },
+  {
+   "id": "V4",
+   "kind": "manual_valve",
+   "tag": null,
+   "bbox": [
+    0.2227,
+    0.3357,
+    0.2333,
+    0.347
+   ],
+   "confidence": 0.93,
+   "size": "8\""
+  },
+  {
+   "id": "V5",
+   "kind": "manual_valve",
+   "tag": null,
+   "bbox": [
+    0.2107,
+    0.3696,
+    0.2213,
+    0.381
+   ],
+   "confidence": 0.93,
+   "size": "8\""
+  },
+  {
+   "id": "V6",
+   "kind": "manual_valve",
+   "tag": null,
+   "bbox": [
+    0.2227,
+    0.3696,
+    0.2333,
+    0.381
+   ],
+   "confidence": 0.93,
+   "size": "8\""
+  },
+  {
+   "id": "V8",
+   "kind": "manual_valve",
+   "tag": null,
+   "bbox": [
+    0.3487,
+    0.3357,
+    0.3593,
+    0.347
+   ],
+   "confidence": 0.93,
+   "size": "8\""
+  },
+  {
+   "id": "V9",
+   "kind": "manual_valve",
+   "tag": null,
+   "bbox": [
+    0.3613,
+    0.3357,
+    0.372,
+    0.347
+   ],
+   "confidence": 0.93,
+   "size": "8\""
+  },
+  {
+   "id": "V10",
+   "kind": "manual_valve",
+   "tag": null,
+   "bbox": [
+    0.3487,
+    0.3696,
+    0.3593,
+    0.381
+   ],
+   "confidence": 0.93,
+   "size": "8\""
+  },
+  {
+   "id": "V11",
+   "kind": "manual_valve",
+   "tag": null,
+   "bbox": [
+    0.3613,
+    0.3696,
+    0.372,
+    0.381
+   ],
+   "confidence": 0.93,
+   "size": "8\""
+  },
+  {
+   "id": "D1",
+   "kind": "drain",
+   "tag": null,
+   "bbox": [
+    0.1307,
+    0.3649,
+    0.1413,
+    0.3762
+   ],
+   "confidence": 0.93,
+   "size": "1\"",
+   "notes": "Note 2"
+  },
+  {
+   "id": "SB1",
+   "kind": "spectacle_blind",
+   "tag": null,
+   "bbox": [
+    0.516,
+    0.5413,
+    0.5267,
+    0.5526
+   ],
+   "confidence": 0.93
+  },
+  {
+   "id": "V12",
+   "kind": "globe_valve",
+   "tag": null,
+   "bbox": [
+    0.49,
+    0.3329,
+    0.5007,
+    0.3442
+   ],
+   "confidence": 0.93
+  },
+  {
+   "id": "CHK1",
+   "kind": "check_valve",
+   "tag": null,
+   "bbox": [
+    0.5207,
+    0.2904,
+    0.5313,
+    0.3017
+   ],
+   "confidence": 0.93
+  },
+  {
+   "id": "SB2",
+   "kind": "spectacle_blind",
+   "tag": null,
+   "bbox": [
+    0.516,
+    0.6601,
+    0.5267,
+    0.6714
+   ],
+   "confidence": 0.93
+  },
+  {
+   "id": "V13",
+   "kind": "manual_valve",
+   "tag": null,
+   "bbox": [
+    0.462,
+    0.6827,
+    0.4727,
+    0.694
+   ],
+   "confidence": 0.93
+  },
+  {
+   "id": "D2",
+   "kind": "drain",
+   "tag": null,
+   "bbox": [
+    0.4987,
+    0.6959,
+    0.5093,
+    0.7072
+   ],
+   "confidence": 0.93,
+   "size": "1\"",
+   "notes": "Note 2"
+  },
+  {
+   "id": "V24",
+   "kind": "manual_valve",
+   "tag": null,
+   "bbox": [
+    0.4673,
+    0.6073,
+    0.478,
+    0.6186
+   ],
+   "confidence": 0.93,
+   "normal_position": "closed"
+  },
+  {
+   "id": "V14",
+   "kind": "manual_valve",
+   "tag": null,
+   "bbox": [
+    0.4653,
+    0.7449,
+    0.476,
+    0.7562
+   ],
+   "confidence": 0.93
+  },
+  {
+   "id": "SB3",
+   "kind": "spectacle_blind",
+   "tag": null,
+   "bbox": [
+    0.486,
+    0.7817,
+    0.4967,
+    0.793
+   ],
+   "confidence": 0.93
+  },
+  {
+   "id": "CHK2",
+   "kind": "check_valve",
+   "tag": null,
+   "bbox": [
+    0.486,
+    0.7921,
+    0.4967,
+    0.8034
+   ],
+   "confidence": 0.93
+  },
+  {
+   "id": "V15",
+   "kind": "globe_valve",
+   "tag": null,
+   "bbox": [
+    0.486,
+    0.8025,
+    0.4967,
+    0.8138
+   ],
+   "confidence": 0.93
+  },
+  {
+   "id": "V16",
+   "kind": "manual_valve",
+   "tag": null,
+   "bbox": [
+    0.6727,
+    0.7214,
+    0.6833,
+    0.7327
+   ],
+   "confidence": 0.93
+  },
+  {
+   "id": "V17",
+   "kind": "manual_valve",
+   "tag": null,
+   "bbox": [
+    0.7007,
+    0.4856,
+    0.7113,
+    0.4969
+   ],
+   "confidence": 0.93
+  },
+  {
+   "id": "V18",
+   "kind": "manual_valve",
+   "tag": null,
+   "bbox": [
+    0.582,
+    0.4724,
+    0.5927,
+    0.4837
+   ],
+   "confidence": 0.93,
+   "size": "1 1/2\""
+  },
+  {
+   "id": "VB-2911",
+   "kind": "vacuum_breaker",
+   "tag": "VB-2911",
+   "bbox": [
+    0.582,
+    0.4281,
+    0.5927,
+    0.4394
+   ],
+   "confidence": 0.93
+  },
+  {
+   "id": "V19",
+   "kind": "manual_valve",
+   "tag": null,
+   "bbox": [
+    0.5973,
+    0.4743,
+    0.608,
+    0.4856
+   ],
+   "confidence": 0.93,
+   "size": "1\""
+  },
+  {
+   "id": "VT1",
+   "kind": "vent",
+   "tag": null,
+   "bbox": [
+    0.606,
+    0.5073,
+    0.6167,
+    0.5186
+   ],
+   "confidence": 0.93,
+   "notes": "High point vent, note 3"
+  },
+  {
+   "id": "V21",
+   "kind": "manual_valve",
+   "tag": null,
+   "bbox": [
+    0.6493,
+    0.4573,
+    0.66,
+    0.4686
+   ],
+   "confidence": 0.93,
+   "size": "1\"",
+   "normal_position": "open",
+   "notes": "CSO (car-sealed open)"
+  },
+  {
+   "id": "PSV-2907",
+   "kind": "relief_valve",
+   "tag": "PSV-2907",
+   "bbox": [
+    0.6493,
+    0.4092,
+    0.66,
+    0.4206
+   ],
+   "confidence": 0.93,
+   "size": "1D1",
+   "attributes": {
+    "set_pressure": "440 psig",
+    "case": "THERM. EXP"
+   }
+  },
+  {
+   "id": "D4",
+   "kind": "drain",
+   "tag": null,
+   "bbox": [
+    0.658,
+    0.4328,
+    0.6687,
+    0.4441
+   ],
+   "confidence": 0.93,
+   "size": "3/4\""
+  },
+  {
+   "id": "V22",
+   "kind": "manual_valve",
+   "tag": null,
+   "bbox": [
+    0.6867,
+    0.5677,
+    0.6973,
+    0.579
+   ],
+   "confidence": 0.93,
+   "size": "8\"",
+   "normal_position": "closed"
+  },
+  {
+   "id": "V23",
+   "kind": "manual_valve",
+   "tag": null,
+   "bbox": [
+    0.7127,
+    0.5677,
+    0.7233,
+    0.579
+   ],
+   "confidence": 0.93,
+   "size": "8\"",
+   "normal_position": "closed"
+  },
+  {
+   "id": "VD0",
+   "kind": "vent",
+   "tag": null,
+   "bbox": [
+    0.2607,
+    0.3036,
+    0.2713,
+    0.3149
+   ],
+   "confidence": 0.93
+  },
+  {
+   "id": "VD1",
+   "kind": "vent",
+   "tag": null,
+   "bbox": [
+    0.31,
+    0.3036,
+    0.3207,
+    0.3149
+   ],
+   "confidence": 0.93
+  },
+  {
+   "id": "VD2",
+   "kind": "drain",
+   "tag": null,
+   "bbox": [
+    0.27,
+    0.4121,
+    0.2807,
+    0.4234
+   ],
+   "confidence": 0.93
+  },
+  {
+   "id": "VD3",
+   "kind": "drain",
+   "tag": null,
+   "bbox": [
+    0.302,
+    0.4121,
+    0.3127,
+    0.4234
+   ],
+   "confidence": 0.93
+  },
+  {
+   "id": "VD4",
+   "kind": "vent",
+   "tag": null,
+   "bbox": [
+    0.4987,
+    0.5384,
+    0.5093,
+    0.5497
+   ],
+   "confidence": 0.93
+  },
+  {
+   "id": "VD5",
+   "kind": "drain",
+   "tag": null,
+   "bbox": [
+    0.4987,
+    0.5875,
+    0.5093,
+    0.5988
+   ],
+   "confidence": 0.93
+  },
+  {
+   "id": "VD6",
+   "kind": "vent",
+   "tag": null,
+   "bbox": [
+    0.4987,
+    0.6157,
+    0.5093,
+    0.6271
+   ],
+   "confidence": 0.93
+  },
+  {
+   "id": "VD7",
+   "kind": "vent",
+   "tag": null,
+   "bbox": [
+    0.5193,
+    0.6157,
+    0.53,
+    0.6271
+   ],
+   "confidence": 0.93
+  },
+  {
+   "id": "VD8",
+   "kind": "drain",
+   "tag": null,
+   "bbox": [
+    0.4987,
+    0.6638,
+    0.5093,
+    0.6752
+   ],
+   "confidence": 0.93
+  },
+  {
+   "id": "LV-2911",
+   "kind": "other",
+   "tag": null,
+   "bbox": [
+    0.2493,
+    0.298,
+    0.26,
+    0.3093
+   ],
+   "confidence": 0.93,
+   "name": "Air cooler louvre actuator",
+   "actuator": "pneumatic"
+  }
+ ],
+ "instruments": [
+  {
+   "id": "TT-2909",
+   "tag": "TT-2909",
+   "location": "field",
+   "bbox": [
+    0.1673,
+    0.3215,
+    0.182,
+    0.3423
+   ],
+   "confidence": 0.95,
+   "measures": {
+    "line": "L1",
+    "after": "V2"
+   }
+  },
+  {
+   "id": "TI-2909",
+   "tag": "TI-2909",
+   "location": "dcs",
+   "bbox": [
+    0.1673,
+    0.2838,
+    0.182,
+    0.3046
+   ],
+   "confidence": 0.95
+  },
+  {
+   "id": "TG-2910",
+   "tag": "TG-2910",
+   "location": "field",
+   "bbox": [
+    0.1827,
+    0.3215,
+    0.1973,
+    0.3423
+   ],
+   "confidence": 0.95,
+   "measures": {
+    "line": "L1",
+    "after": "V2"
+   }
+  },
+  {
+   "id": "TT-2911",
+   "tag": "TT-2911",
+   "location": "field",
+   "bbox": [
+    0.3967,
+    0.3215,
+    0.4113,
+    0.3423
+   ],
+   "confidence": 0.95,
+   "measures": {
+    "line": "L4",
+    "after": "V9"
+   }
+  },
+  {
+   "id": "TIC-2911",
+   "tag": "TIC-2911",
+   "location": "dcs",
+   "bbox": [
+    0.3967,
+    0.2885,
+    0.4113,
+    0.3093
+   ],
+   "confidence": 0.95,
+   "attributes": {
+    "alarm": "H"
+   }
+  },
+  {
+   "id": "TY-2911",
+   "tag": "TY-2911",
+   "location": "field",
+   "bbox": [
+    0.2473,
+    0.2555,
+    0.262,
+    0.2763
+   ],
+   "confidence": 0.95
+  },
+  {
+   "id": "TG-2912",
+   "tag": "TG-2912",
+   "location": "field",
+   "bbox": [
+    0.416,
+    0.3215,
+    0.4307,
+    0.3423
+   ],
+   "confidence": 0.95,
+   "measures": {
+    "line": "L4",
+    "after": "V9"
+   }
+  },
+  {
+   "id": "TT-2917",
+   "tag": "TT-2917",
+   "location": "field",
+   "bbox": [
+    0.434,
+    0.3215,
+    0.4487,
+    0.3423
+   ],
+   "confidence": 0.95,
+   "measures": {
+    "line": "L4",
+    "after": "V9"
+   }
+  },
+  {
+   "id": "PSD-2917",
+   "tag": "PSD-2917",
+   "location": "plc",
+   "bbox": [
+    0.434,
+    0.2885,
+    0.4487,
+    0.3093
+   ],
+   "confidence": 0.95,
+   "notes": "H-234-001 TRIP"
+  },
+  {
+   "id": "TI-2917",
+   "tag": "TI-2917",
+   "location": "dcs",
+   "bbox": [
+    0.434,
+    0.2565,
+    0.4487,
+    0.2772
+   ],
+   "confidence": 0.95,
+   "attributes": {
+    "alarm": "HH"
+   }
+  },
+  {
+   "id": "TT-2913",
+   "tag": "TT-2913",
+   "location": "field",
+   "bbox": [
+    0.4227,
+    0.7977,
+    0.4373,
+    0.8185
+   ],
+   "confidence": 0.95,
+   "measures": {
+    "line": "L9",
+    "after": "V13"
+   }
+  },
+  {
+   "id": "TI-2913",
+   "tag": "TI-2913",
+   "location": "dcs",
+   "bbox": [
+    0.3973,
+    0.7977,
+    0.412,
+    0.8185
+   ],
+   "confidence": 0.95,
+   "attributes": {
+    "alarm": "H"
+   }
+  },
+  {
+   "id": "TW-2921",
+   "tag": "TW-2921",
+   "location": "field",
+   "bbox": [
+    0.5613,
+    0.6082,
+    0.576,
+    0.6289
+   ],
+   "confidence": 0.95,
+   "measures": {
+    "line": "L8"
+   }
+  },
+  {
+   "id": "TW-2922",
+   "tag": "TW-2922",
+   "location": "field",
+   "bbox": [
+    0.588,
+    0.6082,
+    0.6027,
+    0.6289
+   ],
+   "confidence": 0.95,
+   "measures": {
+    "line": "L13"
+   }
+  },
+  {
+   "id": "PG-2913",
+   "tag": "PG-2913",
+   "location": "field",
+   "bbox": [
+    0.6127,
+    0.4451,
+    0.6273,
+    0.4658
+   ],
+   "confidence": 0.95,
+   "measures": {
+    "line": "L14"
+   }
+  },
+  {
+   "id": "TT-2916",
+   "tag": "TT-2916",
+   "location": "field",
+   "bbox": [
+    0.6287,
+    0.4602,
+    0.6433,
+    0.4809
+   ],
+   "confidence": 0.95,
+   "measures": {
+    "line": "L14"
+   }
+  },
+  {
+   "id": "TI-2916",
+   "tag": "TI-2916",
+   "location": "dcs",
+   "bbox": [
+    0.6287,
+    0.4196,
+    0.6433,
+    0.4404
+   ],
+   "confidence": 0.95,
+   "attributes": {
+    "alarm": "H,L"
+   }
+  },
+  {
+   "id": "TG-2917",
+   "tag": "TG-2917",
+   "location": "field",
+   "bbox": [
+    0.6727,
+    0.4592,
+    0.6873,
+    0.48
+   ],
+   "confidence": 0.95,
+   "measures": {
+    "line": "L14"
+   }
+  },
+  {
+   "id": "PG-2914",
+   "tag": "PG-2914",
+   "location": "field",
+   "bbox": [
+    0.5953,
+    0.6808,
+    0.61,
+    0.7016
+   ],
+   "confidence": 0.95,
+   "measures": {
+    "line": "L12",
+    "after": "V16"
+   }
+  },
+  {
+   "id": "HIC-2903A",
+   "tag": "HIC-2903A",
+   "location": "dcs",
+   "bbox": [
+    0.2167,
+    0.4121,
+    0.2313,
+    0.4328
+   ],
+   "confidence": 0.95
+  },
+  {
+   "id": "HY-2903A",
+   "tag": "HY-2903A",
+   "location": "field",
+   "bbox": [
+    0.2473,
+    0.4121,
+    0.262,
+    0.4328
+   ],
+   "confidence": 0.95
+  },
+  {
+   "id": "HS-2901A",
+   "tag": "HS-2901A",
+   "location": "field",
+   "bbox": [
+    0.2167,
+    0.4394,
+    0.2313,
+    0.4602
+   ],
+   "confidence": 0.95,
+   "notes": "Vibration reset, note 9"
+  },
+  {
+   "id": "VSHH-2901A",
+   "tag": "VSHH-2901A",
+   "location": "field",
+   "bbox": [
+    0.2473,
+    0.4394,
+    0.262,
+    0.4602
+   ],
+   "confidence": 0.95,
+   "measures": {
+    "item": "FAN-A"
+   }
+  },
+  {
+   "id": "VA-2901A",
+   "tag": "VA-2901A",
+   "location": "dcs",
+   "bbox": [
+    0.2093,
+    0.4969,
+    0.224,
+    0.5177
+   ],
+   "confidence": 0.95,
+   "attributes": {
+    "alarm": "HH"
+   }
+  },
+  {
+   "id": "ESD-3200A",
+   "tag": "ESD-3200",
+   "location": "plc",
+   "bbox": [
+    0.2093,
+    0.5205,
+    0.224,
+    0.5413
+   ],
+   "confidence": 0.95
+  },
+  {
+   "id": "HS-2901A2",
+   "tag": "HS-2901A2",
+   "location": "dcs",
+   "bbox": [
+    0.2093,
+    0.5441,
+    0.224,
+    0.5648
+   ],
+   "confidence": 0.95,
+   "name": "STOP/START"
+  },
+  {
+   "id": "SEQ-A",
+   "tag": null,
+   "location": "plc",
+   "bbox": [
+    0.1847,
+    0.5441,
+    0.1993,
+    0.5648
+   ],
+   "confidence": 0.95,
+   "function": "SEQ"
+  },
+  {
+   "id": "HS-2901A1",
+   "tag": "HS-2901A1",
+   "location": "dcs",
+   "bbox": [
+    0.2667,
+    0.5073,
+    0.2813,
+    0.5281
+   ],
+   "confidence": 0.95,
+   "name": "LOCAL/REMOTE"
+  },
+  {
+   "id": "XI-2901A",
+   "tag": "XI-2901A",
+   "location": "dcs",
+   "bbox": [
+    0.2667,
+    0.5441,
+    0.2813,
+    0.5648
+   ],
+   "confidence": 0.95,
+   "name": "AVAILABLE"
+  },
+  {
+   "id": "XL-2901A",
+   "tag": "XL-2901A",
+   "location": "dcs",
+   "bbox": [
+    0.2393,
+    0.5875,
+    0.254,
+    0.6082
+   ],
+   "confidence": 0.95,
+   "name": "RUNNING/STOP"
+  },
+  {
+   "id": "XA-2901A",
+   "tag": "XA-2901A",
+   "location": "dcs",
+   "bbox": [
+    0.2667,
+    0.5875,
+    0.2813,
+    0.6082
+   ],
+   "confidence": 0.95,
+   "name": "FAULT"
+  },
+  {
+   "id": "HSF-A",
+   "tag": null,
+   "location": "field",
+   "bbox": [
+    0.1947,
+    0.578,
+    0.2093,
+    0.5988
+   ],
+   "confidence": 0.95,
+   "function": "HS",
+   "name": "START/STOP"
+  },
+  {
+   "id": "HSE-A",
+   "tag": null,
+   "location": "field",
+   "bbox": [
+    0.1947,
+    0.6073,
+    0.2093,
+    0.628
+   ],
+   "confidence": 0.95,
+   "function": "HS",
+   "name": "EMERGENCY STOP"
+  },
+  {
+   "id": "HIC-2903B",
+   "tag": "HIC-2903B",
+   "location": "dcs",
+   "bbox": [
+    0.3507,
+    0.4121,
+    0.3653,
+    0.4328
+   ],
+   "confidence": 0.95
+  },
+  {
+   "id": "HY-2903B",
+   "tag": "HY-2903B",
+   "location": "field",
+   "bbox": [
+    0.3187,
+    0.4121,
+    0.3333,
+    0.4328
+   ],
+   "confidence": 0.95
+  },
+  {
+   "id": "HS-2901B",
+   "tag": "HS-2901B",
+   "location": "field",
+   "bbox": [
+    0.3507,
+    0.4394,
+    0.3653,
+    0.4602
+   ],
+   "confidence": 0.95,
+   "notes": "Vibration reset, note 9"
+  },
+  {
+   "id": "VSHH-2901B",
+   "tag": "VSHH-2901B",
+   "location": "field",
+   "bbox": [
+    0.3187,
+    0.4394,
+    0.3333,
+    0.4602
+   ],
+   "confidence": 0.95,
+   "measures": {
+    "item": "FAN-B"
+   }
+  },
+  {
+   "id": "VA-2901B",
+   "tag": "VA-2901B",
+   "location": "dcs",
+   "bbox": [
+    0.346,
+    0.4941,
+    0.3607,
+    0.5149
+   ],
+   "confidence": 0.95,
+   "attributes": {
+    "alarm": "HH"
+   }
+  },
+  {
+   "id": "ESD-3200B",
+   "tag": "ESD-3200",
+   "location": "plc",
+   "bbox": [
+    0.346,
+    0.5196,
+    0.3607,
+    0.5403
+   ],
+   "confidence": 0.95
+  },
+  {
+   "id": "HS-2901B2",
+   "tag": "HS-2901B2",
+   "location": "dcs",
+   "bbox": [
+    0.346,
+    0.5441,
+    0.3607,
+    0.5648
+   ],
+   "confidence": 0.95,
+   "name": "STOP/START"
+  },
+  {
+   "id": "SEQ-B",
+   "tag": null,
+   "location": "plc",
+   "bbox": [
+    0.3707,
+    0.5441,
+    0.3853,
+    0.5648
+   ],
+   "confidence": 0.95,
+   "function": "SEQ"
+  },
+  {
+   "id": "HS-2901B1",
+   "tag": "HS-2901B1",
+   "location": "dcs",
+   "bbox": [
+    0.29,
+    0.5073,
+    0.3047,
+    0.5281
+   ],
+   "confidence": 0.95,
+   "name": "LOCAL/REMOTE"
+  },
+  {
+   "id": "XI-2901B",
+   "tag": "XI-2901B",
+   "location": "dcs",
+   "bbox": [
+    0.29,
+    0.5441,
+    0.3047,
+    0.5648
+   ],
+   "confidence": 0.95,
+   "name": "AVAILABLE"
+  },
+  {
+   "id": "XL-2901B",
+   "tag": "XL-2901B",
+   "location": "dcs",
+   "bbox": [
+    0.3173,
+    0.5875,
+    0.332,
+    0.6082
+   ],
+   "confidence": 0.95,
+   "name": "RUNNING/STOP"
+  },
+  {
+   "id": "XA-2901B",
+   "tag": "XA-2901B",
+   "location": "dcs",
+   "bbox": [
+    0.29,
+    0.5875,
+    0.3047,
+    0.6082
+   ],
+   "confidence": 0.95,
+   "name": "FAULT"
+  },
+  {
+   "id": "HSF-B",
+   "tag": null,
+   "location": "field",
+   "bbox": [
+    0.362,
+    0.578,
+    0.3767,
+    0.5988
+   ],
+   "confidence": 0.95,
+   "function": "HS",
+   "name": "START/STOP"
+  },
+  {
+   "id": "HSE-B",
+   "tag": null,
+   "location": "field",
+   "bbox": [
+    0.362,
+    0.6073,
+    0.3767,
+    0.628
+   ],
+   "confidence": 0.95,
+   "function": "HS",
+   "name": "EMERGENCY STOP"
+  }
+ ],
+ "lines": [
+  {
+   "id": "L1",
+   "from": "OPC1",
+   "to": "E-234-009",
+   "path": [
+    "V1",
+    "KV-2904",
+    "V2",
+    "V3",
+    "V4"
+   ],
+   "line_number": "P-234-03016-F3D-8\"-Is",
+   "size": "8\"",
+   "service": "spent butane",
+   "flow_direction": "shown",
+   "confidence": 0.93
+  },
+  {
+   "id": "L2",
+   "from": {
+    "line": "L1",
+    "after": "V2"
+   },
+   "to": "E-234-009",
+   "path": [
+    "V5",
+    "V6"
+   ],
+   "line_number": null,
+   "size": "8\"",
+   "service": "spent butane",
+   "flow_direction": "shown",
+   "confidence": 0.93
+  },
+  {
+   "id": "L3",
+   "from": {
+    "line": "L1",
+    "after": "V1"
+   },
+   "to": "D1",
+   "path": [],
+   "line_number": null,
+   "size": "1\"",
+   "service": null,
+   "flow_direction": "shown",
+   "confidence": 0.93
+  },
+  {
+   "id": "L4",
+   "from": "E-234-009",
+   "to": "E-234-010A",
+   "path": [
+    "V8",
+    "V9",
+    "SB1"
+   ],
+   "line_number": "P-234-03301-CD3D-8\"-N",
+   "size": "8\"",
+   "service": "spent butane",
+   "flow_direction": "shown",
+   "confidence": 0.93
+  },
+  {
+   "id": "L5",
+   "from": "E-234-009",
+   "to": {
+    "line": "L4",
+    "after": "V9"
+   },
+   "path": [
+    "V10",
+    "V11"
+   ],
+   "line_number": null,
+   "size": "8\"",
+   "service": "spent butane",
+   "flow_direction": "shown",
+   "confidence": 0.93
+  },
+  {
+   "id": "L6",
+   "from": {
+    "line": "L4",
+    "after": "V9"
+   },
+   "to": "OPC2",
+   "path": [
+    "V12"
+   ],
+   "line_number": "P-234-03303-CD3D-2\"-N",
+   "size": "2\"",
+   "service": "spent butane",
+   "flow_direction": "shown",
+   "confidence": 0.93
+  },
+  {
+   "id": "L7",
+   "from": "OPC3",
+   "to": {
+    "line": "L4",
+    "after": "V9"
+   },
+   "path": [
+    "CHK1"
+   ],
+   "line_number": "P-234-03505-CD3D-3\"-N",
+   "size": "3\"",
+   "service": "minimum flow butane",
+   "flow_direction": "shown",
+   "confidence": 0.93
+  },
+  {
+   "id": "L8",
+   "from": "E-234-010A",
+   "to": "E-234-010B",
+   "path": [],
+   "line_number": null,
+   "size": null,
+   "service": "spent butane",
+   "flow_direction": "inferred",
+   "confidence": 0.93
+  },
+  {
+   "id": "L9",
+   "from": "E-234-010B",
+   "to": "OPC4",
+   "path": [
+    "SB2",
+    "V13"
+   ],
+   "line_number": "P-234-03306-CD3D-4\"-N / P-234-03302-CD3D-6\"-N",
+   "size": "6\"",
+   "service": "spent butane",
+   "flow_direction": "shown",
+   "confidence": 0.93
+  },
+  {
+   "id": "L10",
+   "from": {
+    "line": "L9",
+    "after": "SB2"
+   },
+   "to": {
+    "line": "L9",
+    "after": "V13"
+   },
+   "path": [],
+   "line_number": null,
+   "size": null,
+   "service": "spent butane",
+   "flow_direction": "inferred",
+   "confidence": 0.93,
+   "notes": "Seal loop for sub-cooling, note 12, 540 mm"
+  },
+  {
+   "id": "L20",
+   "from": {
+    "line": "L8"
+   },
+   "to": {
+    "line": "L10"
+   },
+   "path": [
+    "V24"
+   ],
+   "line_number": "P-234-03304-CD3D-1\"-N",
+   "size": "1\"",
+   "service": "seal loop vent",
+   "flow_direction": "inferred",
+   "confidence": 0.93
+  },
+  {
+   "id": "L3b",
+   "from": {
+    "line": "L9",
+    "after": "SB2"
+   },
+   "to": "D2",
+   "path": [],
+   "line_number": null,
+   "size": "1\"",
+   "service": null,
+   "flow_direction": "shown",
+   "confidence": 0.93
+  },
+  {
+   "id": "L11",
+   "from": {
+    "line": "L9",
+    "after": "V13"
+   },
+   "to": "HCD",
+   "path": [
+    "V14",
+    "SB3",
+    "CHK2",
+    "V15"
+   ],
+   "line_number": "HCD-234-03302-CZ2D-1\"-N / HCD-234-03301-ASL2D-1\"-Ic",
+   "size": "1\"",
+   "service": "hydrocarbon closed drain",
+   "flow_direction": "shown",
+   "confidence": 0.93
+  },
+  {
+   "id": "L12",
+   "from": "OPC5",
+   "to": "E-234-010B",
+   "path": [
+    "V16"
+   ],
+   "line_number": "SWS-234-03301-115201D-10\"-N",
+   "size": "10\"",
+   "service": "sea water",
+   "flow_direction": "shown",
+   "confidence": 0.93
+  },
+  {
+   "id": "L13",
+   "from": "E-234-010B",
+   "to": "E-234-010A",
+   "path": [],
+   "line_number": null,
+   "size": null,
+   "service": "sea water",
+   "flow_direction": "inferred",
+   "confidence": 0.93
+  },
+  {
+   "id": "L14",
+   "from": "E-234-010A",
+   "to": "OPC6",
+   "path": [
+    "V17"
+   ],
+   "line_number": "SWR-234-03301-115201D-10\"-N",
+   "size": "10\"",
+   "service": "sea water",
+   "flow_direction": "shown",
+   "confidence": 0.93
+  },
+  {
+   "id": "L15",
+   "from": {
+    "line": "L14"
+   },
+   "to": "VB-2911",
+   "path": [
+    "V18"
+   ],
+   "line_number": null,
+   "size": "1 1/2\"",
+   "service": "sea water",
+   "flow_direction": "inferred",
+   "confidence": 0.93
+  },
+  {
+   "id": "L16",
+   "from": {
+    "line": "L14"
+   },
+   "to": "VT1",
+   "path": [
+    "V19"
+   ],
+   "line_number": null,
+   "size": "1\"",
+   "service": null,
+   "flow_direction": "shown",
+   "confidence": 0.93
+  },
+  {
+   "id": "L17",
+   "from": {
+    "line": "L14"
+   },
+   "to": "GRADE",
+   "path": [
+    "V21",
+    "PSV-2907"
+   ],
+   "line_number": "SWR-234-03302-115201D-1\"-N",
+   "size": "1\"",
+   "service": "sea water relief",
+   "flow_direction": "shown",
+   "confidence": 0.93
+  },
+  {
+   "id": "L17b",
+   "from": {
+    "line": "L17",
+    "after": "V21"
+   },
+   "to": "D4",
+   "path": [],
+   "line_number": null,
+   "size": "3/4\"",
+   "service": null,
+   "flow_direction": "shown",
+   "confidence": 0.93
+  },
+  {
+   "id": "L18",
+   "from": {
+    "line": "L12"
+   },
+   "to": {
+    "line": "L14"
+   },
+   "path": [
+    "V22"
+   ],
+   "line_number": null,
+   "size": "8\"",
+   "service": "sea water backflush",
+   "flow_direction": "inferred",
+   "confidence": 0.8
+  },
+  {
+   "id": "L19",
+   "from": {
+    "line": "L12",
+    "after": "V16"
+   },
+   "to": {
+    "line": "L14",
+    "after": "V17"
+   },
+   "path": [
+    "V23"
+   ],
+   "line_number": null,
+   "size": "8\"",
+   "service": "sea water backflush",
+   "flow_direction": "inferred",
+   "confidence": 0.8
+  },
+  {
+   "id": "LV0",
+   "from": "E-234-009",
+   "to": "VD0",
+   "path": [],
+   "line_number": null,
+   "size": null,
+   "service": null,
+   "flow_direction": "inferred",
+   "confidence": 0.93
+  },
+  {
+   "id": "LV1",
+   "from": "E-234-009",
+   "to": "VD1",
+   "path": [],
+   "line_number": null,
+   "size": null,
+   "service": null,
+   "flow_direction": "inferred",
+   "confidence": 0.93
+  },
+  {
+   "id": "LV2",
+   "from": "E-234-009",
+   "to": "VD2",
+   "path": [],
+   "line_number": null,
+   "size": null,
+   "service": null,
+   "flow_direction": "inferred",
+   "confidence": 0.93
+  },
+  {
+   "id": "LV3",
+   "from": "E-234-009",
+   "to": "VD3",
+   "path": [],
+   "line_number": null,
+   "size": null,
+   "service": null,
+   "flow_direction": "inferred",
+   "confidence": 0.93
+  },
+  {
+   "id": "LV4",
+   "from": "E-234-010A",
+   "to": "VD4",
+   "path": [],
+   "line_number": null,
+   "size": null,
+   "service": null,
+   "flow_direction": "inferred",
+   "confidence": 0.93
+  },
+  {
+   "id": "LV5",
+   "from": "E-234-010A",
+   "to": "VD5",
+   "path": [],
+   "line_number": null,
+   "size": null,
+   "service": null,
+   "flow_direction": "inferred",
+   "confidence": 0.93
+  },
+  {
+   "id": "LV6",
+   "from": "E-234-010B",
+   "to": "VD6",
+   "path": [],
+   "line_number": null,
+   "size": null,
+   "service": null,
+   "flow_direction": "inferred",
+   "confidence": 0.93
+  },
+  {
+   "id": "LV7",
+   "from": "E-234-010B",
+   "to": "VD7",
+   "path": [],
+   "line_number": null,
+   "size": null,
+   "service": null,
+   "flow_direction": "inferred",
+   "confidence": 0.93
+  },
+  {
+   "id": "LV8",
+   "from": "E-234-010B",
+   "to": "VD8",
+   "path": [],
+   "line_number": null,
+   "size": null,
+   "service": null,
+   "flow_direction": "inferred",
+   "confidence": 0.93
+  },
+  {
+   "id": "LX",
+   "from": "AIRIN",
+   "to": "E-234-009",
+   "path": [
+    "LV-2911"
+   ],
+   "line_number": null,
+   "size": null,
+   "service": "cooling air",
+   "flow_direction": "inferred",
+   "confidence": 0.6
+  }
+ ],
+ "signals": [
+  {
+   "from": "TT-2909",
+   "to": "TI-2909",
+   "type": "electrical",
+   "purpose": "measurement",
+   "confidence": 0.9
+  },
+  {
+   "from": "TT-2911",
+   "to": "TIC-2911",
+   "type": "electrical",
+   "purpose": "measurement",
+   "confidence": 0.9
+  },
+  {
+   "from": "TIC-2911",
+   "to": "TY-2911",
+   "type": "electrical",
+   "purpose": "control",
+   "confidence": 0.9
+  },
+  {
+   "from": "TT-2917",
+   "to": "PSD-2917",
+   "type": "electrical",
+   "purpose": "trip",
+   "confidence": 0.9
+  },
+  {
+   "from": "PSD-2917",
+   "to": "TI-2917",
+   "type": "electrical",
+   "purpose": "alarm",
+   "confidence": 0.9
+  },
+  {
+   "from": "TT-2913",
+   "to": "TI-2913",
+   "type": "electrical",
+   "purpose": "measurement",
+   "confidence": 0.9
+  },
+  {
+   "from": "TT-2916",
+   "to": "TI-2916",
+   "type": "electrical",
+   "purpose": "measurement",
+   "confidence": 0.9
+  },
+  {
+   "from": "TY-2911",
+   "to": "LV-2911",
+   "type": "pneumatic",
+   "purpose": "control",
+   "confidence": 0.9
+  },
+  {
+   "from": "HIC-2903A",
+   "to": "HY-2903A",
+   "type": "electrical",
+   "purpose": "control",
+   "confidence": 0.9
+  },
+  {
+   "from": "HY-2903A",
+   "to": "FAN-A",
+   "type": "pneumatic",
+   "purpose": "control",
+   "confidence": 0.9
+  },
+  {
+   "from": "HS-2901A",
+   "to": "VSHH-2901A",
+   "type": "electrical",
+   "purpose": "control",
+   "confidence": 0.9
+  },
+  {
+   "from": "VSHH-2901A",
+   "to": "MCC-A",
+   "type": "electrical",
+   "purpose": "trip",
+   "confidence": 0.9
+  },
+  {
+   "from": "MCC-A",
+   "to": "VA-2901A",
+   "type": "electrical",
+   "purpose": "alarm",
+   "confidence": 0.9
+  },
+  {
+   "from": "ESD-3200A",
+   "to": "MCC-A",
+   "type": "electrical",
+   "purpose": "trip",
+   "confidence": 0.9
+  },
+  {
+   "from": "HS-2901A2",
+   "to": "MCC-A",
+   "type": "electrical",
+   "purpose": "control",
+   "confidence": 0.9
+  },
+  {
+   "from": "SEQ-A",
+   "to": "HS-2901A2",
+   "type": "software",
+   "purpose": "control",
+   "confidence": 0.9
+  },
+  {
+   "from": "HS-2901A1",
+   "to": "MCC-A",
+   "type": "electrical",
+   "purpose": "control",
+   "confidence": 0.9
+  },
+  {
+   "from": "MCC-A",
+   "to": "XI-2901A",
+   "type": "electrical",
+   "purpose": "status",
+   "confidence": 0.9
+  },
+  {
+   "from": "MCC-A",
+   "to": "XL-2901A",
+   "type": "electrical",
+   "purpose": "status",
+   "confidence": 0.9
+  },
+  {
+   "from": "MCC-A",
+   "to": "XA-2901A",
+   "type": "electrical",
+   "purpose": "alarm",
+   "confidence": 0.9
+  },
+  {
+   "from": "HSF-A",
+   "to": "MCC-A",
+   "type": "electrical",
+   "purpose": "control",
+   "confidence": 0.9
+  },
+  {
+   "from": "HSE-A",
+   "to": "MCC-A",
+   "type": "electrical",
+   "purpose": "trip",
+   "confidence": 0.9
+  },
+  {
+   "from": "MCC-A",
+   "to": "MOTOR-A",
+   "type": "electrical",
+   "purpose": "control",
+   "confidence": 0.9
+  },
+  {
+   "from": "HIC-2903B",
+   "to": "HY-2903B",
+   "type": "electrical",
+   "purpose": "control",
+   "confidence": 0.9
+  },
+  {
+   "from": "HY-2903B",
+   "to": "FAN-B",
+   "type": "pneumatic",
+   "purpose": "control",
+   "confidence": 0.9
+  },
+  {
+   "from": "HS-2901B",
+   "to": "VSHH-2901B",
+   "type": "electrical",
+   "purpose": "control",
+   "confidence": 0.9
+  },
+  {
+   "from": "VSHH-2901B",
+   "to": "MCC-B",
+   "type": "electrical",
+   "purpose": "trip",
+   "confidence": 0.9
+  },
+  {
+   "from": "MCC-B",
+   "to": "VA-2901B",
+   "type": "electrical",
+   "purpose": "alarm",
+   "confidence": 0.9
+  },
+  {
+   "from": "ESD-3200B",
+   "to": "MCC-B",
+   "type": "electrical",
+   "purpose": "trip",
+   "confidence": 0.9
+  },
+  {
+   "from": "HS-2901B2",
+   "to": "MCC-B",
+   "type": "electrical",
+   "purpose": "control",
+   "confidence": 0.9
+  },
+  {
+   "from": "SEQ-B",
+   "to": "HS-2901B2",
+   "type": "software",
+   "purpose": "control",
+   "confidence": 0.9
+  },
+  {
+   "from": "HS-2901B1",
+   "to": "MCC-B",
+   "type": "electrical",
+   "purpose": "control",
+   "confidence": 0.9
+  },
+  {
+   "from": "MCC-B",
+   "to": "XI-2901B",
+   "type": "electrical",
+   "purpose": "status",
+   "confidence": 0.9
+  },
+  {
+   "from": "MCC-B",
+   "to": "XL-2901B",
+   "type": "electrical",
+   "purpose": "status",
+   "confidence": 0.9
+  },
+  {
+   "from": "MCC-B",
+   "to": "XA-2901B",
+   "type": "electrical",
+   "purpose": "alarm",
+   "confidence": 0.9
+  },
+  {
+   "from": "HSF-B",
+   "to": "MCC-B",
+   "type": "electrical",
+   "purpose": "control",
+   "confidence": 0.9
+  },
+  {
+   "from": "HSE-B",
+   "to": "MCC-B",
+   "type": "electrical",
+   "purpose": "trip",
+   "confidence": 0.9
+  },
+  {
+   "from": "MCC-B",
+   "to": "MOTOR-B",
+   "type": "electrical",
+   "purpose": "control",
+   "confidence": 0.9
+  }
+ ],
+ "off_page_connectors": [
+  {
+   "id": "OPC1",
+   "direction": "in",
+   "name": "SPENT BUTANE (COOLING / FILLING)",
+   "other_drawing": "234-3.00-031",
+   "other_item": "V-234-002A~D",
+   "line_number": "P-234-03016-F3D-8\"-Is",
+   "bbox": [
+    0.0467,
+    0.3508,
+    0.1,
+    0.3659
+   ],
+   "confidence": 0.95
+  },
+  {
+   "id": "OPC2",
+   "direction": "out",
+   "name": "SPENT BUTANE",
+   "other_drawing": "234-3.00-035",
+   "other_item": "V-234-004",
+   "line_number": "P-234-03303-CD3D-2\"-N",
+   "bbox": [
+    0.74,
+    0.2367,
+    0.7933,
+    0.2518
+   ],
+   "confidence": 0.95
+  },
+  {
+   "id": "OPC3",
+   "direction": "in",
+   "name": "MIN. FLOW",
+   "other_drawing": "234-3.00-035",
+   "other_item": "P-234-002A/B",
+   "line_number": "P-234-03505-CD3D-3\"-N",
+   "bbox": [
+    0.74,
+    0.2885,
+    0.7933,
+    0.3036
+   ],
+   "confidence": 0.95
+  },
+  {
+   "id": "OPC4",
+   "direction": "out",
+   "name": "SPENT BUTANE (COOLING / FILLING)",
+   "other_drawing": "234-3.00-034",
+   "other_item": "F-234-004A/B",
+   "line_number": "P-234-03302-CD3D-6\"-N",
+   "bbox": [
+    0.74,
+    0.8911,
+    0.7933,
+    0.9062
+   ],
+   "confidence": 0.95
+  },
+  {
+   "id": "OPC5",
+   "direction": "in",
+   "name": "SEA WATER SUPPLY",
+   "other_drawing": "234-3.00-027",
+   "other_item": null,
+   "line_number": "SWS-234-03301-115201D-10\"-N",
+   "bbox": [
+    0.74,
+    0.7195,
+    0.7933,
+    0.7346
+   ],
+   "confidence": 0.95
+  },
+  {
+   "id": "OPC6",
+   "direction": "out",
+   "name": "SEA WATER RETURN",
+   "other_drawing": "237-3.00-050",
+   "other_item": null,
+   "line_number": "SWR-234-03301-115201D-10\"-N",
+   "bbox": [
+    0.74,
+    0.4837,
+    0.7933,
+    0.4988
+   ],
+   "confidence": 0.95
+  }
+ ],
+ "boundaries": [
+  {
+   "id": "HCD",
+   "name": "HCD (closed drain header)",
+   "direction": "sink",
+   "confidence": 0.95
+  },
+  {
+   "id": "GRADE",
+   "name": "TO GRADE AT SAFE LOCATION",
+   "direction": "sink",
+   "confidence": 0.95
+  },
+  {
+   "id": "AIRIN",
+   "name": "Cooling air (louvres)",
+   "direction": "source",
+   "confidence": 0.6
+  }
+ ],
+ "tiles_reviewed": [
+  "r1c1",
+  "r1c2",
+  "r1c3",
+  "r1c4",
+  "r1c5",
+  "r1c6",
+  "r1c7",
+  "r2c1",
+  "r2c2",
+  "r2c3",
+  "r2c4",
+  "r2c5",
+  "r2c6",
+  "r2c7",
+  "r3c1",
+  "r3c2",
+  "r3c3",
+  "r3c4",
+  "r3c5",
+  "r3c6",
+  "r3c7",
+  "r4c1",
+  "r4c2",
+  "r4c3",
+  "r4c4",
+  "r4c5",
+  "r4c6",
+  "r4c7",
+  "r5c1",
+  "r5c2",
+  "r5c3",
+  "r5c4",
+  "r5c5",
+  "r5c6",
+  "r5c7"
+ ],
+ "unreadable": []
+}

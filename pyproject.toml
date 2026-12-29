@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "process-data-extraction"
+version = "0.1.0"
+description = "Turn a converted P&ID into registers, design-limit prompts, HAZOP node packs and simulation gaps"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest"]
+simulation = ["neqsim", "numpy"]
+
+[project.scripts]
+procdata = "procdata.cli:main"
+
+[tool.setuptools]
+packages = ["procdata"]
